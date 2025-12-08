@@ -1,0 +1,10 @@
+John,77
+Drake,68
+Sam,97
+Patrick,87
+Michael,74
+Chris,64
+Pete,88
+Jeff,72
+Noah,63
+Adam,62
